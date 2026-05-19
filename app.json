@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Trak",
+    "slug": "trak",
+    "scheme": "trak",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.trak.app"
+    },
+    "android": {
+      "package": "com.trak.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1220"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "ctaTrainKey": "",
+      "ctaBusKey": "",
+      "metraUsername": "",
+      "metraPassword": ""
+    }
+  }
+}
